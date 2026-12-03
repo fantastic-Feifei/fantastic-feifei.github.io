@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://feifeisun.github.io/sitemap.xml
+Sitemap: https://fantastic-feifei.github.io/sitemap.xml
