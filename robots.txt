@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://feifeisun.github.io/sitemap.xml
