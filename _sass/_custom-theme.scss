@@ -1,6 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@300;400;500;600;700&display=swap');
+
+
+/* #region Global Typography */
+
+body {
+  font-family: 'Roboto Slab', Georgia, serif;
+  font-weight: 400;
+  line-height: 1.7;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Roboto Slab', Georgia, serif;
+}
+
+p, li, td, th {
+  font-family: 'Roboto Slab', Georgia, serif;
+}
+
+.navbar,
+.navbar-brand,
+.nav-link {
+  font-family: 'Roboto Slab', Georgia, serif;
+}
+
+.card-title,
+.timeline-title,
+.date-badge {
+  font-family: 'Roboto Slab', Georgia, serif;
+}
+
+/* #endregion */
+
+// @import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;500;600;700;900&display=swap');
+
+// /* #region Global Typography */
+
+// body {
+//   font-family: 'Merriweather', Georgia, serif;
+//   font-weight: 400;
+//   line-height: 1.8;
+// }
+
+// h1, h2, h3, h4, h5, h6,
+// p, li, td, th,
+// .navbar,
+// .navbar-brand,
+// .nav-link,
+// .card-title,
+// .timeline-title,
+// .date-badge {
+//   font-family: 'Merriweather', Georgia, serif;
+// }
+
+/* #endregion */
+
 // ========================================
 // Personal Color Palette
 // ========================================
+
 
 // Light mode
 :root {
