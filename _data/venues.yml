@@ -1,9 +1,10 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
-  color: "#00369f"
+"IEEE Access":
+  color: "#fbaf31"
 
-"PhysRev":
-  url: https://journals.aps.org/
+"PACLIC":
+  url: https://aclanthology.org/venues/paclic/
+  color: "#32b176"
 
-"Vision":
-  color: "#009f36"
+"NeurIPS WS":
+  url: https://reasoning-workshop.github.io/
+  color: "#7755A6"
