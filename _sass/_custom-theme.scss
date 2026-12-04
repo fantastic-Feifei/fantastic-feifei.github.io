@@ -1,0 +1,39 @@
+// ========================================
+// Personal Color Palette
+// ========================================
+
+// Light mode
+:root {
+  --global-theme-color: #006C99;
+  --global-hover-color: #01A0E4;
+
+  --personal-blue: #01A0E4;
+  --personal-light-blue: #B5E4F4;
+  --personal-yellow: #FFEFA1;
+  --personal-lemon: #FDED02;
+  --personal-green: #329D85;
+  --personal-pink: #FFB6C1;
+}
+
+// Dark mode
+html[data-theme="dark"] {
+  --global-theme-color: #87CEFA;
+  --global-hover-color: #B5E4F4;
+}
+
+/* Link typography */
+.post-content a,
+.post-description a {
+  font-weight: 500;
+}
+
+/* Active navigation item */
+.navbar .nav-item.active .nav-link,
+.navbar .nav-link.active {
+  font-weight: 700;
+}
+
+/* Profile card headings */
+.profile-card .card-title {
+  font-weight: 500;
+}

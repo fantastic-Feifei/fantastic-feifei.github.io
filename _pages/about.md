@@ -28,7 +28,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Hi! I am Feifei. I am a Ph.D. candidate at the Japan Advanced Institute of Science and Technology (JAIST). My research primarily focuses on Natural Language Processing (NLP) and Artificial Intelligence (AI), with particular interests in Large Language Models (LLMs), reasoning, and Explainable AI (XAI). Both my master's and doctoral studies have been under the supervision of [Professor Minh Le Nguyen](https://fp.jaist.ac.jp/public/Default2.aspx?id=525&l=0).
+Hi! I am Feifei. I am a Ph.D. candidate at the Japan Advanced Institute of Science and Technology (JAIST). My research primarily focuses on Natural Language Processing (NLP) and Artificial Intelligence (AI), with particular interests in Large Language Models (LLMs), reasoning, and Explainable AI (XAI). Both my master's and doctoral studies have been under the supervision of Prof. [NGUYEN, Minh Le](https://fp.jaist.ac.jp/public/Default2.aspx?id=525&l=0).
 
 I am particularly interested in how language models reason under incomplete or uncertain information, how their reasoning behavior changes when explicit temporal information becomes sparse, and how their reasoning processes can be systematically evaluated and explained.
 
@@ -42,3 +42,4 @@ My long-term research goal is to contribute to the development of more reliable,
 - Reasoning Robustness
 - Explainable AI (XAI)
 - Evaluation and Interpretability of Language Models
+- 
