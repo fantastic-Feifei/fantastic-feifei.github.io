@@ -31,7 +31,7 @@ toc:
   }
 
   .profile-card .card-title {
-    color: var(--global-theme-color);
+    color: var(--global-hover-color);
     font-weight: 400;
     margin-bottom: 24px;
   }
