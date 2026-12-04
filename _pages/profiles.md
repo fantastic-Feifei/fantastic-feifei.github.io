@@ -1,13 +1,24 @@
 ---
-layout: page
-title: Profile
+layout: profile
 permalink: /profile/
-description:
+title: Profile
+# description: Academic and Professional Background
 nav: true
 nav_order: 1
+cv_pdf: /assets/pdf/feifeisun_CV.pdf
+toc:
+  sidebar: left
 ---
 
+
 <style>
+  /* Profile Page Width */
+
+  body > .container {
+    max-width: 1100px;
+  }
+
+
   .profile-card {
     border: none;
     border-radius: 8px;
@@ -126,10 +137,11 @@ nav_order: 1
 }
 </style>
 
+
 <div class="card profile-card mt-3 mb-4">
   <div class="card-body">
   <!-- #region General Information -->
-    <h2 class="card-title">General Information</h2>
+    <h2 class="card-title" id="General Information">General Information</h2>
 
     <table class="table table-borderless mb-0">
       <tr>
@@ -171,7 +183,7 @@ nav_order: 1
 <div class="card profile-card mt-3 mb-4">
   <div class="card-body">
   <!-- #region Research Areas -->
-    <h2 class="card-title">Research Areas</h2>
+    <h2 class="card-title" id="Research Areas">Research Areas</h2>
 
     <p>
       My research primarily focuses on Natural Language
@@ -194,7 +206,7 @@ nav_order: 1
 <div class="card profile-card mt-3 mb-4">
   <div class="card-body">
 
-    <h2 class="card-title">Education</h2>
+    <h2 class="card-title" id="Education">Education</h2>
 
   <!-- #region Education -->
     <div class="row timeline-item">
@@ -281,7 +293,7 @@ nav_order: 1
 <div class="card profile-card mt-3 mb-4">
   <div class="card-body">
 
-    <h2 class="card-title">Work Experience</h2>
+    <h2 class="card-title" id="Work Experience">Work Experience</h2>
 
   <!-- #region Industry Experience -->
     <div class="timeline-item">
@@ -431,7 +443,7 @@ nav_order: 1
 <div class="card profile-card mt-3 mb-4">
   <div class="card-body">
 
-    <h2 class="card-title">Honors, Awards & Scholarships</h2>
+    <h2 class="card-title" id="Honors, Awards & Scholarships">Honors, Awards & Scholarships</h2>
 
 
     <!-- JASSO Scholarship -->
@@ -515,7 +527,7 @@ nav_order: 1
 <div class="card profile-card mt-3 mb-4">
   <div class="card-body">
 
-    <h2 class="card-title">Computer Skills</h2>
+    <h2 class="card-title" id="Computer Skills">Computer Skills</h2>
 
     <!-- Programming Languages -->
     <div class="skill-item">
@@ -595,7 +607,7 @@ nav_order: 1
 <div class="card profile-card mt-3 mb-4">
   <div class="card-body">
 
-    <h2 class="card-title">Licenses & Certifications</h2>
+    <h2 class="card-title" id="Licenses & Certifications">Licenses & Certifications</h2>
 
     <!-- JLPT -->
     <div class="timeline-item">
@@ -669,7 +681,7 @@ nav_order: 1
 <div class="card profile-card mt-3 mb-4">
   <div class="card-body">
 
-    <h2 class="card-title">Sports & Martial Arts</h2>
+    <h2 class="card-title" id="Physical Skills">Physical Skills</h2>
 
     <!-- Kyudo -->
     <div class="timeline-item">

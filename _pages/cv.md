@@ -2,9 +2,9 @@
 layout: cv
 permalink: /cv/
 title: CV
-nav: true
+nav: false
 nav_order: 5
-cv_pdf: feifeisun_CV.pdf
+cv_pdf: /assets/pdf/feifeisun_CV.pdf
 cv_format: rendercv
 description: Academic Curriculum Vitae
 toc:

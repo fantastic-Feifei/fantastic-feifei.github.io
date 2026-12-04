@@ -1,8 +1,40 @@
+# region Journal
+
 "IEEE Access":
-  color: "#D9A520"
+  color: "#FF8C00"
+
+# endregion
+
+
+# region International Conferences
+
+"KSE":
+  color: "#1E90FF"
+
+"ESANN":
+  color: "#1E90FF"
 
 "PACLIC":
-  color: "#01A0E4"
+  color: "#1E90FF"
+
+"NLDB":
+  color: "#1E90FF"
 
 "FoRLM":
-  color: "#329D85"
+  color: "#1E90FF"
+
+"NeurIPS WS":
+  color: "#1E90FF"
+
+# endregion
+
+
+# region Domestic Conferences
+
+"NLP":
+  color: "#008000"
+
+"YANS":
+  color: "#008000"
+
+# endregion
