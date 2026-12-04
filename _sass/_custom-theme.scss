@@ -9,7 +9,7 @@
 
   --personal-blue: #01A0E4;
   --personal-light-blue: #B5E4F4;
-  --personal-yellow: #FFEFA1;
+  --personal-yellow: #FFAE00;
   --personal-lemon: #FDED02;
   --personal-green: #329D85;
   --personal-pink: #FFB6C1;
@@ -24,7 +24,7 @@ html[data-theme="dark"] {
 /* Link typography */
 .post-content a,
 .post-description a {
-  font-weight: 500;
+  font-weight: 600;
 }
 
 /* Active navigation item */
@@ -36,4 +36,14 @@ html[data-theme="dark"] {
 /* Profile card headings */
 .profile-card .card-title {
   font-weight: 500;
+}
+
+.social a img[src*="bata"] {
+  border-radius: 50%;
+  object-fit: cover;
+  transition: transform 0.25s ease;
+}
+
+.social a:hover img[src*="bata"] {
+  transform: scale(1.12);
 }

@@ -28,18 +28,23 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Hi! I am Feifei. I am a Ph.D. candidate at the Japan Advanced Institute of Science and Technology (JAIST). My research primarily focuses on Natural Language Processing (NLP) and Artificial Intelligence (AI), with particular interests in Large Language Models (LLMs), reasoning, and Explainable AI (XAI). Both my master's and doctoral studies have been under the supervision of Prof. [NGUYEN, Minh Le](https://fp.jaist.ac.jp/public/Default2.aspx?id=525&l=0).
+Hi! I am Feifei, a Ph.D. candidate at the Japan Advanced Institute of Science and Technology (JAIST). My research primarily focuses on Natural Language Processing (NLP) and Artificial Intelligence (AI). Both my master's and doctoral studies have been under the supervision of Prof. [NGUYEN, Minh Le](https://fp.jaist.ac.jp/public/Default2.aspx?id=525&l=0).
 
-I am particularly interested in how language models reason under incomplete or uncertain information, how their reasoning behavior changes when explicit temporal information becomes sparse, and how their reasoning processes can be systematically evaluated and explained.
+My current research investigates the reasoning capabilities, robustness, and interpretability of Large Language Models (LLMs), particularly under incomplete or uncertain information.
 
-My long-term research goal is to contribute to the development of more reliable, interpretable, and trustworthy artificial intelligence systems.
+I am also passionate about interdisciplinary AI research, integrating AI methodologies with domain-specific knowledge to address scientific and societal challenges. 
 
-## Research Interests
+I welcome opportunities for interdisciplinary research and collaboration.
 
-- Natural Language Processing
-- Large Language Models
-- Temporal Reasoning
-- Reasoning Robustness
-- Explainable AI (XAI)
-- Evaluation and Interpretability of Language Models
-- 
+# Research Interests
+
+- Natural Language Processing (NLP) and Large Language Models (LLMs)
+- Temporal and Logical Reasoning
+- Explainable AI (XAI) and Model Interpretability
+- Model Evaluation and Robustness
+- Data Analytics and Predictive Modeling
+- Interdisciplinary AI Research
+  - Legal AI
+  - AI for Science (AI4Science)
+  - AI for Climate and Environmental Science
+  - AI and Cognitive Science

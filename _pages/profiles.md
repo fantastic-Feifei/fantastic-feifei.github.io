@@ -32,15 +32,18 @@ nav_order: 1
   }
 
   .profile-card .badge {
-    background-color: var(--global-theme-color) !important;
+    background-color: var(--personal-yellow) !important;
     color: white;
     font-size: 0.8rem;
     padding: 6px 10px;
   }
 
-  .date-badge {
+.date-badge {
   display: inline-block;
-  background-color: var(--global-theme-color);
+  width: 175px;
+  box-sizing: border-box;
+  text-align: center;
+  background-color: var(--personal-yellow);
   color: #ffffff;
   font-size: 0.85rem;
   font-weight: 700;
@@ -101,11 +104,31 @@ nav_order: 1
     text-align: left;
   }
 }
+
+/* Computer Skills */
+
+.skill-item {
+  padding: 15px 0;
+}
+
+.skill-item + .skill-item {
+  border-top: 1px solid var(--global-divider-color);
+}
+
+.skill-item ul {
+  padding-left: 25px;
+  margin: 0;
+  list-style-type: circle;
+}
+
+.skill-item strong {
+  font-weight: 500;
+}
 </style>
 
-<div class="card mt-3 mb-4">
+<div class="card profile-card mt-3 mb-4">
   <div class="card-body">
-
+  <!-- #region General Information -->
     <h2 class="card-title">General Information</h2>
 
     <table class="table table-borderless mb-0">
@@ -128,20 +151,26 @@ nav_order: 1
       <tr>
         <th>Languages</th>
         <td>
-          Chinese (Native)<br>
-          English (TOEIC 915, TOEFL iBT 98)<br>
-          Japanese (<a href="https://www.jlpt.jp/maintenance.html" target="_blank" rel="noopener noreferrer">JLPT N1</a>, intermediate)
+        <ul>
+          <li>Chinese (Native)<br></li>
+          <li>English (Intermediate, 
+            <a href="https://www.iibc-global.org/toeic/test/lr.html" target="_blank" rel="noopener noreferrer">TOEIC</a> 915,
+          <a href="https://www.ets.org/toefl.html" target="_blank" rel="noopener noreferrer">TOEFL iBT</a> 98
+          )<br></li>
+          
+          <li>Japanese (Intermediate, <a href="https://www.jlpt.jp/maintenance.html" target="_blank" rel="noopener noreferrer">JLPT N1</a>)<br></li>
+        </ul>
+          All listed language qualifications were achieved on the first attempt.
         </td>
       </tr>
     </table>
-
-  </div>
+      </div>
 </div>
 
 
-<div class="card mt-3 mb-4">
+<div class="card profile-card mt-3 mb-4">
   <div class="card-body">
-
+  <!-- #region Research Areas -->
     <h2 class="card-title">Research Areas</h2>
 
     <p>
@@ -157,9 +186,9 @@ nav_order: 1
       exploring how AI can be integrated with knowledge
       and methodologies from different scientific disciplines.
     </p>
-
-  </div>
+      </div>
 </div>
+
 
 
 <div class="card profile-card mt-3 mb-4">
@@ -167,7 +196,7 @@ nav_order: 1
 
     <h2 class="card-title">Education</h2>
 
-    <!-- Doctoral Degree -->
+  <!-- #region Education -->
     <div class="row timeline-item">
 
       <div class="col-md-3 mb-2">
@@ -244,16 +273,17 @@ nav_order: 1
 
       </div>
     </div>
-
-  </div>
+      </div>
 </div>
+
+
 
 <div class="card profile-card mt-3 mb-4">
   <div class="card-body">
 
     <h2 class="card-title">Work Experience</h2>
 
-  <!-- Industry Experience -->
+  <!-- #region Industry Experience -->
     <div class="timeline-item">
       <div class="timeline-date">
         <span class="date-badge">JUL 2022 – SEP 2023</span>
@@ -269,7 +299,7 @@ nav_order: 1
               rel="noopener noreferrer">iFLYTEK</a>,
             Hefei, China
           </li>
-          <li>Research and development of Natural Language Processing algorithms</li>
+          <li>Research and development of AI Education algorithms</li>
           <li>AI-powered educational systems, automated assessment, recommendation, and diagnostic analysis</li>
           <li>Semantic similarity and information retrieval</li>
         </ul>
@@ -294,9 +324,9 @@ nav_order: 1
         </ul>
       </div>
     </div>
-  <!-- #endregion -->
 
-    <!-- Innovation TA -->
+
+  <!-- #region Innovation TA -->
     <div class="timeline-item">
       <div class="timeline-date">
         <span class="date-badge">APR 2024 – JUL 2024</span>
@@ -314,7 +344,8 @@ nav_order: 1
       </div>
     </div>
 
-        <!-- Japanese Language TA -->
+
+  <!-- #region Japanese Language TA -->
     <div class="timeline-item">
       <div class="timeline-date">
         <span class="date-badge">APR 2024 – PRESENT</span>
@@ -333,7 +364,7 @@ nav_order: 1
     </div>
 
     
-    <!-- IT Help Desk -->
+  <!-- #region IT Help Desk -->
     <div class="timeline-item">
       <div class="timeline-date">
         <span class="date-badge">APR 2025 – PRESENT</span>
@@ -350,7 +381,9 @@ nav_order: 1
       </div>
     </div>
 
-  <!-- Peer Counselor -->
+
+
+  <!-- #region Peer Counselor -->
   <div class="timeline-item">
     <div class="timeline-date">
       <span class="date-badge">OCT 2026 – PRESENT</span>
@@ -365,7 +398,7 @@ nav_order: 1
         <li>Student Peer Counseling Service (学生によるなんでも相談室)</li>
 
         <li>
-          Supervisor: Assoc. Prof.
+          Instructor: Assoc. Prof.
           <a href="https://fp.jaist.ac.jp/public/Default2.aspx?id=630&l=0"
             target="_blank"
             rel="noopener noreferrer">Sasaki, Megumi</a>
@@ -392,3 +425,273 @@ nav_order: 1
 
   </div>
 </div>
+
+<!-- #region Honors, Awards & Scholarships -->
+
+<div class="card profile-card mt-3 mb-4">
+  <div class="card-body">
+
+    <h2 class="card-title">Honors, Awards & Scholarships</h2>
+
+
+    <!-- JASSO Scholarship -->
+    <div class="timeline-item">
+      <div class="timeline-date">
+        <span class="date-badge">OCT 2023 – MAR 2024</span>
+      </div>
+      <div class="timeline-content">
+        <div class="timeline-title">
+          JASSO Scholarship
+        </div>
+        <ul>
+          <li>
+            <a href="https://www.jasso.go.jp/en/"
+              target="_blank"
+              rel="noopener noreferrer">
+              Japan Student Services Organization (JASSO)
+            </a>
+          </li>
+          <li>
+            Repayment exemption granted in recognition
+            of outstanding academic performance
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- JAIST Scholarship M Program -->
+    <div class="timeline-item">
+      <div class="timeline-date">
+        <span class="date-badge">APR 2021 – MAR 2022</span>
+      </div>
+      <div class="timeline-content">
+        <div class="timeline-title">
+          JAIST Scholarship M Program
+        </div>
+        <ul>
+          <li>
+            Japan Advanced Institute of Science and Technology
+            (JAIST)
+          </li>
+          <li>
+            Ranked among the top 25% of second-year
+            master's students
+          </li>
+        </ul>
+      </div>
+    </div>
+
+
+
+    <!-- NLP2026 Poster Special Award -->
+    <div class="timeline-item">
+      <div class="timeline-date">
+        <span class="date-badge">MAR 2026</span>
+      </div>
+      <div class="timeline-content">
+        <div class="timeline-title">
+          Poster Special Award
+        </div>
+        <ul>
+          <li>
+          <a href="https://anlp.jp/nlp2026/"
+              target="_blank"
+              rel="noopener noreferrer">
+              The 32nd Annual Meeting of the Association
+            for Natural Language Processing (NLP2026)
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    
+  </div>
+</div>
+
+
+
+<!-- #region Computer Skills -->
+
+<div class="card profile-card mt-3 mb-4">
+  <div class="card-body">
+
+    <h2 class="card-title">Computer Skills</h2>
+
+    <!-- Programming Languages -->
+    <div class="skill-item">
+      <ul>
+        <li>
+          <strong>Programming Languages:</strong>
+          <td>Python, C, C++, SQL, Java/C#, JavaScript</td>
+        </li>
+      </ul>
+    </div>
+
+    <!-- AI and Machine Learning -->
+    <div class="skill-item">
+      <ul>
+        <li>
+          <strong>AI & Machine Learning:</strong>
+          PyTorch, TensorFlow, Hugging Face Transformers, Scikit-learn
+        </li>
+      </ul>
+    </div>
+
+    <!-- Data Analytics -->
+    <div class="skill-item">
+      <ul>
+        <li>
+          <strong>Data Analytics & Visualization:</strong>
+          NumPy, Pandas, SciPy, Matplotlib, Seaborn
+        </li>
+      </ul>
+    </div>
+
+    <!-- Operating Systems -->
+    <div class="skill-item">
+      <ul>
+        <li>
+          <strong>Operating Systems:</strong>
+          Windows, Linux
+        </li>
+      </ul>
+    </div>
+
+    <!-- Development Tools -->
+    <div class="skill-item">
+      <ul>
+        <li>
+          <strong>Development Tools:</strong>
+          Git, GitHub, Docker, VS Code
+        </li>
+      </ul>
+    </div>
+
+    <!-- Academic Tools -->
+    <div class="skill-item">
+      <ul>
+        <li>
+          <strong>Academic Tools:</strong>
+          LaTeX, Overleaf, BibTeX
+        </li>
+      </ul>
+    </div>
+
+    <!-- Web Development -->
+    <div class="skill-item">
+      <ul>
+        <li>
+          <strong>Web Development:</strong>
+          HTML, CSS, Markdown, Jekyll
+        </li>
+      </ul>
+    </div>
+
+  </div>
+</div>
+
+<!-- #region Licenses & Certifications -->
+
+<div class="card profile-card mt-3 mb-4">
+  <div class="card-body">
+
+    <h2 class="card-title">Licenses & Certifications</h2>
+
+    <!-- JLPT -->
+    <div class="timeline-item">
+      <div class="timeline-date">
+        <span class="date-badge">Jul 2019</span>
+      </div>
+
+      <div class="timeline-content">
+        <div class="timeline-title">
+          Japanese-Language Proficiency Test (JLPT N1)
+        </div>
+        <ul>
+          <li>Highest certification level (N1)</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- TOEIC -->
+    <div class="timeline-item">
+      <div class="timeline-date">
+        <span class="date-badge">Aug 2021</span>
+      </div>
+
+      <div class="timeline-content">
+        <div class="timeline-title">
+          TOEIC Listening & Reading
+        </div>
+        <ul>
+          <li>Score: 915 / 990</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- TOEFL -->
+    <div class="timeline-item">
+      <div class="timeline-date">
+        <span class="date-badge">Jan 2018</span>
+      </div>
+
+      <div class="timeline-content">
+        <div class="timeline-title">
+          TOEFL iBT
+        </div>
+        <ul>
+          <li>Score: 98 / 120</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Guide Interpreter -->
+    <div class="timeline-item">
+      <div class="timeline-date">
+        <span class="date-badge">JAN 2025</span>
+      </div>
+
+      <div class="timeline-content">
+        <div class="timeline-title">
+          Regional Licensed Guide Interpreter (Kanazawa)
+        </div>
+        <ul>
+          <li>地域通訳案内士（金沢）</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- #region Physical Skills -->
+
+<div class="card profile-card mt-3 mb-4">
+  <div class="card-body">
+
+    <h2 class="card-title">Sports & Martial Arts</h2>
+
+    <!-- Kyudo -->
+    <div class="timeline-item">
+      <div class="timeline-date">
+        <span class="date-badge">OCT 2026</span>
+      </div>
+
+      <div class="timeline-content">
+        <div class="timeline-title">
+          Kyudo (Japanese Archery) – 3rd Dan
+        </div>
+        <ul>
+          <li>
+            <a href="https://www.kyudo.jp/"
+              target="_blank"
+              rel="noopener noreferrer">
+              All Nippon Kyudo Federation
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+

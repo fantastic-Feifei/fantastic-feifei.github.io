@@ -1,10 +1,8 @@
 "IEEE Access":
-  color: "#fbaf31"
+  color: "#D9A520"
 
 "PACLIC":
-  url: https://aclanthology.org/venues/paclic/
-  color: "#32b176"
+  color: "#01A0E4"
 
-"NeurIPS WS":
-  url: https://reasoning-workshop.github.io/
-  color: "#7755A6"
+"FoRLM":
+  color: "#329D85"
