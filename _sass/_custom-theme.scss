@@ -370,3 +370,15 @@ th,
   color: var(--global-text-color-light);
   margin-bottom: 16px;
 }
+
+progress {
+  height: 2px;
+}
+
+.progress-container {
+  height: 4px;
+}
+
+.progress-bar {
+  height: 4px;
+}
