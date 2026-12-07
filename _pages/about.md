@@ -36,7 +36,7 @@ I am also passionate about interdisciplinary AI research, integrating AI methodo
 
 I welcome opportunities for interdisciplinary research and collaboration.
 
-# Research Interests
+### Research Interests
 
 - Natural Language Processing (NLP) and Large Language Models (LLMs)
 - Temporal and Logical Reasoning
