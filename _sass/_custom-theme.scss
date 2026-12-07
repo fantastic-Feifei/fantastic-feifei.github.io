@@ -68,6 +68,11 @@ th,
   font-family: var(--site-font-family);
 }
 
+/* News capitalization */
+h2 a[href="/news/"] {
+  text-transform: capitalize !important;
+}
+
 /* Link Typography */
 
 .post-content a,
@@ -262,9 +267,7 @@ th,
   line-height: 1.5;
 }
 
-h2 a[href="/news/"] {
-  text-transform: capitalize;
-}
+
 
 /* #region News Date Badge */
 
