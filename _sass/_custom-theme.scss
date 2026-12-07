@@ -69,9 +69,12 @@ th,
 }
 
 /* News capitalization */
+
+/*! purgecss start ignore */
 h2 a[href="/news/"] {
   text-transform: capitalize !important;
 }
+/*! purgecss end ignore */
 
 /* Link Typography */
 
