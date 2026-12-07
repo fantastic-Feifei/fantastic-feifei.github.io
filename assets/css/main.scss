@@ -8,7 +8,7 @@
 
 // Design tokens
 @use "variables" with (
-  $max-content-width: {{ site.max_width | default: "930px" }}
+  $max-content-width: {{site.max_width | default: "930px"}}
 );
 
 // Original al-folio styles

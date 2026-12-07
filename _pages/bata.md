@@ -119,12 +119,10 @@ margin-bottom: 30px;
     <span class="bata-tag">Professional Napper</span>
     <span class="bata-tag">Food Enthusiast</span>
     <span class="bata-tag">Research Companion</span>
-</div>
 
 </div>
 
-
-
+</div>
 
 <div class="card bata-card">
 <div class="card-body">
@@ -161,7 +159,6 @@ margin-bottom: 30px;
 </div>
 </div>
 
-
 <div class="card bata-card">
 <div class="card-body">
 
@@ -181,8 +178,6 @@ margin-bottom: 30px;
 </div>
 
 <!-- #endregion -->
-
-
 
 <div class="card bata-card">
 <div class="card-body">
@@ -221,7 +216,6 @@ margin-bottom: 30px;
 </div>
 
 <!-- #endregion -->
-
 
 <!-- #region Selected Achievements -->
 

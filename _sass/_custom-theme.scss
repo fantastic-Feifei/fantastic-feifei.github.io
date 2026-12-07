@@ -1,20 +1,19 @@
-@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@300;400;500;600;700&family=Merriweather:wght@300;400;500;600;700;900&display=swap');
-
+@import url("https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@300;400;500;600;700&family=Merriweather:wght@300;400;500;600;700;900&display=swap");
 
 /* #region Personal Color Palette */
 
 :root {
   /* Global Theme */
-  --global-theme-color: #01A0E4;
-  --global-hover-color: #01A0E4;
+  --global-theme-color: #01a0e4;
+  --global-hover-color: #01a0e4;
 
   /* Personal Colors */
-  --personal-blue: #1E90FF;
-  --personal-light-blue: #B5E4F4;
-  --personal-yellow: #FF8C00;
-  --personal-lemon: #FDED02;
+  --personal-blue: #1e90ff;
+  --personal-light-blue: #b5e4f4;
+  --personal-yellow: #ff8c00;
+  --personal-lemon: #fded02;
   --personal-green: #008000;
-  --personal-pink: #FFB6C1;
+  --personal-pink: #ffb6c1;
 
   /* Publication Colors */
   --publication-journal: var(--personal-yellow);
@@ -22,7 +21,7 @@
   --publication-domestic: var(--personal-green);
 
   /* Typography */
-  --site-font-family: 'Roboto Slab', Georgia, serif;
+  --site-font-family: "Roboto Slab", Georgia, serif;
 
   /* Alternative Font */
   // --site-font-family: 'Merriweather', Georgia, serif;
@@ -30,20 +29,17 @@
   /* Shared Design */
   --badge-radius: 0px;
 
-  --badge-shadow:
-    0 3px 6px rgba(0, 0, 0, 0.22),
-    0 1px 2px rgba(0, 0, 0, 0.12);
+  --badge-shadow: 0 3px 6px rgba(0, 0, 0, 0.22), 0 1px 2px rgba(0, 0, 0, 0.12);
 }
 
 /* Dark Mode */
 
 html[data-theme="dark"] {
-  --global-theme-color: #87CEFA;
-  --global-hover-color: #B5E4F4;
+  --global-theme-color: #87cefa;
+  --global-hover-color: #b5e4f4;
 }
 
 /* #endregion */
-
 
 /* #region Global Typography */
 
@@ -53,8 +49,16 @@ body {
   line-height: 1.7;
 }
 
-h1, h2, h3, h4, h5, h6,
-p, li, td, th,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+li,
+td,
+th,
 .navbar,
 .navbar-brand,
 .nav-link,
@@ -80,7 +84,6 @@ p, li, td, th,
 
 /* #endregion */
 
-
 /* #region Profile */
 
 .profile-card .card-title {
@@ -88,7 +91,6 @@ p, li, td, th,
 }
 
 /* #endregion */
-
 
 /* #region Social Icons */
 
@@ -104,9 +106,7 @@ p, li, td, th,
 
 /* #endregion */
 
-
 /* #region Publications */
-
 
 /* ----------------------------------------
   Publication Category Legend
@@ -143,7 +143,7 @@ p, li, td, th,
   text-align: center;
   line-height: 1.2;
 
-  color: #FFFFFF !important;
+  color: #ffffff !important;
 
   border-radius: var(--badge-radius);
   box-shadow: var(--badge-shadow);
@@ -166,7 +166,6 @@ p, li, td, th,
 .publication-category.domestic-category {
   background-color: var(--publication-domestic) !important;
 }
-
 
 /* ----------------------------------------
   Publication Venue Badges
@@ -204,10 +203,9 @@ p, li, td, th,
 .publications .abbr a:link,
 .publications .abbr a:visited,
 .publications .abbr a:hover {
-  color: #FFFFFF !important;
+  color: #ffffff !important;
   text-decoration: none !important;
 }
-
 
 /* ----------------------------------------
   Publication List
@@ -268,7 +266,6 @@ p, li, td, th,
   text-transform: capitalize;
 }
 
-
 /* #region News Date Badge */
 
 .news table {
@@ -296,7 +293,7 @@ p, li, td, th,
   margin-top: 4px;
 
   background-color: var(--publication-journal);
-  color: #FFFFFF !important;
+  color: #ffffff !important;
 
   font-family: var(--site-font-family);
   font-size: 0.8rem;

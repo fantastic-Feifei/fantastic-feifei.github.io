@@ -1,43 +1,42 @@
 ---
 layout: default
 ---
-
 <div class="post">
-
   <header class="post-header">
-
-    <div style="display: flex;
-                justify-content: space-between;
-                align-items: flex-start;
-                gap: 20px;">
-
+    <div
+      style="
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 20px;
+      "
+    >
       <h1 class="post-title">
         {{ page.title }}
       </h1>
 
       {% if page.cv_pdf %}
-        <a href="{{ page.cv_pdf | relative_url }}"
-           target="_blank"
-           rel="noopener noreferrer"
-           title="View CV (PDF)"
-           aria-label="View CV (PDF)">
-
-          <i class="fa-solid fa-file-pdf"
-             style="font-size: 3rem;"></i>
-
+        <a
+          href="{{ page.cv_pdf | relative_url }}"
+          target="_blank"
+          rel="noopener noreferrer"
+          title="View CV (PDF)"
+          aria-label="View CV (PDF)"
+        >
+          <i
+            class="fa-solid fa-file-pdf"
+            style="font-size: 3rem;"
+          ></i>
         </a>
       {% endif %}
-
     </div>
 
     <p class="post-description">
       {{ page.description }}
     </p>
-
   </header>
 
   <article>
     {{ content }}
   </article>
-
 </div>

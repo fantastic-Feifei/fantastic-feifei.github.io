@@ -10,7 +10,6 @@ toc:
   sidebar: left
 ---
 
-
 <style>
   /* Profile Page Width */
 
@@ -137,7 +136,6 @@ toc:
 }
 </style>
 
-
 <div class="card profile-card mt-3 mb-4">
   <div class="card-body">
   <!-- #region General Information -->
@@ -165,11 +163,11 @@ toc:
         <td>
         <ul>
           <li>Chinese (Native)<br></li>
-          <li>English (Intermediate, 
+          <li>English (Intermediate,
             <a href="https://www.iibc-global.org/toeic/test/lr.html" target="_blank" rel="noopener noreferrer">TOEIC</a> 915,
           <a href="https://www.ets.org/toefl.html" target="_blank" rel="noopener noreferrer">TOEFL iBT</a> 98
           )<br></li>
-          
+
           <li>Japanese (Intermediate, <a href="https://www.jlpt.jp/maintenance.html" target="_blank" rel="noopener noreferrer">JLPT N1</a>)<br></li>
         </ul>
           All listed language qualifications were achieved on the first attempt.
@@ -177,8 +175,8 @@ toc:
       </tr>
     </table>
       </div>
-</div>
 
+</div>
 
 <div class="card profile-card mt-3 mb-4">
   <div class="card-body">
@@ -199,9 +197,8 @@ toc:
       and methodologies from different scientific disciplines.
     </p>
       </div>
+
 </div>
-
-
 
 <div class="card profile-card mt-3 mb-4">
   <div class="card-body">
@@ -209,6 +206,7 @@ toc:
     <h2 class="card-title" id="Education">Education</h2>
 
   <!-- #region Education -->
+
     <div class="row timeline-item">
 
       <div class="col-md-3 mb-2">
@@ -286,9 +284,8 @@ toc:
       </div>
     </div>
       </div>
+
 </div>
-
-
 
 <div class="card profile-card mt-3 mb-4">
   <div class="card-body">
@@ -296,6 +293,7 @@ toc:
     <h2 class="card-title" id="Work Experience">Work Experience</h2>
 
   <!-- #region Industry Experience -->
+
     <div class="timeline-item">
       <div class="timeline-date">
         <span class="date-badge">JUL 2022 – SEP 2023</span>
@@ -319,6 +317,7 @@ toc:
     </div>
 
   <!-- #region Research Ethics TA -->
+
     <!-- Research Ethics TA -->
     <div class="timeline-item">
       <div class="timeline-date">
@@ -337,8 +336,8 @@ toc:
       </div>
     </div>
 
-
   <!-- #region Innovation TA -->
+
     <div class="timeline-item">
       <div class="timeline-date">
         <span class="date-badge">APR 2024 – JUL 2024</span>
@@ -356,8 +355,8 @@ toc:
       </div>
     </div>
 
-
   <!-- #region Japanese Language TA -->
+
     <div class="timeline-item">
       <div class="timeline-date">
         <span class="date-badge">APR 2024 – PRESENT</span>
@@ -375,8 +374,8 @@ toc:
       </div>
     </div>
 
-    
   <!-- #region IT Help Desk -->
+
     <div class="timeline-item">
       <div class="timeline-date">
         <span class="date-badge">APR 2025 – PRESENT</span>
@@ -392,8 +391,6 @@ toc:
         </ul>
       </div>
     </div>
-
-
 
   <!-- #region Peer Counselor -->
   <div class="timeline-item">
@@ -431,9 +428,8 @@ toc:
         </li>
       </ul>
     </div>
-  </div>
 
-    
+  </div>
 
   </div>
 </div>
@@ -516,11 +512,9 @@ toc:
         </ul>
       </div>
     </div>
-    
+
   </div>
 </div>
-
-
 
 <!-- #region Computer Skills -->
 
@@ -704,6 +698,6 @@ toc:
         </ul>
       </div>
     </div>
+
   </div>
 </div>
-
