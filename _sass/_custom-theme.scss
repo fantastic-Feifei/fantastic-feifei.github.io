@@ -318,3 +318,55 @@ th,
 }
 
 /* #endregion */
+
+/* Minimalist sidebar TOC */
+
+#toc-sidebar {
+  font-size: 0.85rem;
+  line-height: 1.6;
+  padding-right: 16px;
+
+  max-height: calc(100vh - 160px);
+  overflow-y: auto;
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+
+  .nav {
+    border-left: 1px solid var(--global-divider-color);
+  }
+
+  .nav-link {
+    color: var(--global-text-color-light);
+    font-size: 0.85rem;
+    font-weight: 400;
+    padding: 7px 12px;
+    border-left: 2px solid transparent;
+    transition: all 0.2s ease;
+
+    &:hover {
+      color: var(--global-theme-color);
+      background-color: transparent;
+      text-decoration: none;
+    }
+
+    &.active {
+      color: var(--global-theme-color);
+      font-weight: 600;
+      border-left: 2px solid var(--global-theme-color);
+      background-color: transparent;
+    }
+  }
+}
+
+#toc-sidebar::before {
+  content: "ON THIS PAGE";
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  color: var(--global-text-color-light);
+  margin-bottom: 16px;
+}
