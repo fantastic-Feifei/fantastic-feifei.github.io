@@ -15,7 +15,11 @@ description: > # the ">" symbol means to ignore newlines until "footer_text:"
   Temporal Reasoning, and Explainable AI.
 footer_text: >
 
-keywords: Feifei Sun, JAIST, NLP, Large Language Models, Temporal Reasoning, Explainable AI, Reasoning Robustness # add your own keywords or leave empty
+keywords: >
+  Feifei Sun, Feifei Sun JAIST, Sun Feifei,
+  孫飛飛, 孙飞飞, ソン フィフィ,
+  NLP, LLM, Temporal Reasoning, Explainable AI,
+  Natural Language Processing, Artificial Intelligence # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 apple_touch_icon: # image name in /assets/img/ (or a rooted path / absolute URL) used for iOS home-screen bookmarks; needs a real 180x180 PNG, since Safari ignores the emoji favicon above. Left empty, iOS falls back to a screenshot of the page.
