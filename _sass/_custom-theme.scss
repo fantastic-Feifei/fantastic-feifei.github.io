@@ -394,3 +394,23 @@ progress {
   margin-top: 0.5rem;
   margin-bottom: 1.5rem;
 }
+
+/* Extended News content */
+
+/*! purgecss start ignore */
+
+.news-full-content {
+  display: none;
+}
+
+.news-archive .news-full-content {
+  display: block;
+  margin-top: 1rem;
+  line-height: 1.7;
+}
+
+.news-archive .news-full-content p {
+  margin-bottom: 1rem;
+}
+
+/*! purgecss end ignore */
