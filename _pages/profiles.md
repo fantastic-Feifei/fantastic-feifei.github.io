@@ -441,6 +441,27 @@ toc:
 
     <h2 class="card-title" id="Honors, Awards & Scholarships">Honors, Awards & Scholarships</h2>
 
+  <!-- JAIST Scholarship M Program -->
+  <div class="timeline-item">
+    <div class="timeline-date">
+      <span class="date-badge">APR 2021 – MAR 2022</span>
+    </div>
+    <div class="timeline-content">
+      <div class="timeline-title">
+        JAIST Scholarship M Program
+      </div>
+      <ul>
+        <li>
+          Japan Advanced Institute of Science and Technology
+          (JAIST)
+        </li>
+        <li>
+          Ranked among the top 25% of second-year
+          master's students
+        </li>
+      </ul>
+    </div>
+  </div>
 
     <!-- JASSO Scholarship -->
     <div class="timeline-item">
@@ -467,27 +488,7 @@ toc:
       </div>
     </div>
 
-    <!-- JAIST Scholarship M Program -->
-    <div class="timeline-item">
-      <div class="timeline-date">
-        <span class="date-badge">APR 2021 – MAR 2022</span>
-      </div>
-      <div class="timeline-content">
-        <div class="timeline-title">
-          JAIST Scholarship M Program
-        </div>
-        <ul>
-          <li>
-            Japan Advanced Institute of Science and Technology
-            (JAIST)
-          </li>
-          <li>
-            Ranked among the top 25% of second-year
-            master's students
-          </li>
-        </ul>
-      </div>
-    </div>
+    
 
 
 
@@ -603,6 +604,26 @@ toc:
 
     <h2 class="card-title" id="Licenses & Certifications">Licenses & Certifications</h2>
 
+    <p class="qualification-note">
+      All qualifications and test scores listed below were achieved on the first attempt.
+    </p>
+
+    <!-- TOEFL -->
+    <div class="timeline-item">
+      <div class="timeline-date">
+        <span class="date-badge">Jan 2018</span>
+      </div>
+
+      <div class="timeline-content">
+        <div class="timeline-title">
+          TOEFL iBT
+        </div>
+        <ul>
+          <li>Score: 98 / 120</li>
+        </ul>
+      </div>
+    </div>
+
     <!-- JLPT -->
     <div class="timeline-item">
       <div class="timeline-date">
@@ -635,37 +656,7 @@ toc:
       </div>
     </div>
 
-    <!-- TOEFL -->
-    <div class="timeline-item">
-      <div class="timeline-date">
-        <span class="date-badge">Jan 2018</span>
-      </div>
-
-      <div class="timeline-content">
-        <div class="timeline-title">
-          TOEFL iBT
-        </div>
-        <ul>
-          <li>Score: 98 / 120</li>
-        </ul>
-      </div>
-    </div>
-
-    <!-- Guide Interpreter -->
-    <div class="timeline-item">
-      <div class="timeline-date">
-        <span class="date-badge">JAN 2025</span>
-      </div>
-
-      <div class="timeline-content">
-        <div class="timeline-title">
-          Regional Licensed Guide Interpreter (Kanazawa)
-        </div>
-        <ul>
-          <li>地域通訳案内士（金沢）</li>
-        </ul>
-      </div>
-    </div>
+    
 
     <!-- Driving License -->
 
@@ -682,7 +673,24 @@ toc:
         <li>普通自動車第一種運転免許</li>
       </ul>
     </div>
+    </div>
 
+
+
+  <!-- Guide Interpreter -->
+  <div class="timeline-item">
+    <div class="timeline-date">
+      <span class="date-badge">JAN 2025</span>
+    </div>
+
+    <div class="timeline-content">
+      <div class="timeline-title">
+        Regional Licensed Guide Interpreter (Kanazawa)
+      </div>
+      <ul>
+        <li>地域通訳案内士（金沢）</li>
+      </ul>
+    </div>
   </div>
 
   </div>
