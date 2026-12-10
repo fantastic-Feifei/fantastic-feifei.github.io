@@ -34,7 +34,7 @@ My current research investigates the reasoning capabilities, robustness, and int
 
 I am also passionate about interdisciplinary AI research, integrating AI methodologies with domain-specific knowledge to address scientific and societal challenges.
 
-I welcome opportunities for interdisciplinary research and collaboration.
+Always open to new research perspectives, meaningful academic exchanges, and interdisciplinary collaborations.
 
 ### Research Interests
 
