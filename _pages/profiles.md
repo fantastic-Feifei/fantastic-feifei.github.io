@@ -488,7 +488,7 @@ toc:
       </div>
     </div>
 
-    
+
 
 
 
@@ -656,7 +656,7 @@ toc:
       </div>
     </div>
 
-    
+
 
     <!-- Driving License -->
 
@@ -675,8 +675,6 @@ toc:
     </div>
     </div>
 
-
-
   <!-- Guide Interpreter -->
   <div class="timeline-item">
     <div class="timeline-date">
@@ -691,6 +689,7 @@ toc:
         <li>地域通訳案内士（金沢）</li>
       </ul>
     </div>
+
   </div>
 
   </div>
