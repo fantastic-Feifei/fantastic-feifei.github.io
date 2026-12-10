@@ -667,6 +667,24 @@ toc:
       </div>
     </div>
 
+    <!-- Driving License -->
+
+  <div class="timeline-item">
+    <div class="timeline-date">
+      <span class="date-badge">Mar 2024</span>
+    </div>
+
+    <div class="timeline-content">
+      <div class="timeline-title">
+        Japanese Driver's License
+      </div>
+      <ul>
+        <li>普通自動車第一種運転免許</li>
+      </ul>
+    </div>
+
+  </div>
+
   </div>
 </div>
 
